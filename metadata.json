@@ -1,0 +1,6 @@
+{
+  "name": "Moss & Bean Café",
+  "description": "Premium specialty coffee shop website in Shanghai featuring handcrafted menu, table reservations, and private event bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
